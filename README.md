@@ -51,8 +51,8 @@ features of this program. A simple program but able to provide value to the user
 ## Installation
 First clone the repository and then install the dependencies:
 ```shell
-git clone <repository-url>
-cd <repository-folder>
+git clone <https://github.com/LukasConradie/OOP-FP-Python-IU-project.git>
+cd <OOP-FP-Python-IU-project>
 
 python -m pip install -r requirements.txt
 ```
